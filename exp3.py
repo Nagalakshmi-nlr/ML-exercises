@@ -9,4 +9,4 @@ print(df.shape)
 print(df.dtype)
 f1=df[df["dept"]=="AIML"]
 print(f1)
-f1.to_csv("AIML_dept.csv",index=false)
+f1.to_csv("AIML_dept.csv",index=False)
